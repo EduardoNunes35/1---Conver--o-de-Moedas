@@ -23,8 +23,6 @@ async function buttonClicado() {
     const dolarValue = data.USDBRL.high
     const euroValue = data.EURBRL.high
     const bitcoinValue = data.BTCBRL.high
-    const libraValue = 7.07
-    const pesoArgentinoValue = 0.034
 
 
 //Seleiciona os campos de moeda do site:
@@ -50,18 +48,6 @@ async function buttonClicado() {
             style: "currency",
             currency: "BTC"
         }).format(inputCurrencyValue / bitcoinValue)
-    }
-    if (selectCurrency.value == "libra") {
-        convertedValues.innerHTML = new Intl.NumberFormat("en-GB", {
-            style: "currency",
-            currency: "GBP"
-        }).format(inputCurrencyValue / libraValue)
-    }
-    if (selectCurrency.value == "peso-argentino") {
-        convertedValues.innerHTML = new Intl.NumberFormat("es-AR", {
-            style: "currency",
-            currency: "ARS"
-        }).format(inputCurrencyValue / pesoArgentinoValue)
     }
 
 
@@ -103,14 +89,6 @@ function changeCurrency() {
     if (selectCurrency.value == "bitcoin") {
         currencyName.innerHTML = "Bit Coin"
         currencyImg.src = "./assets/bitcoin 1.png"
-    }
-    if (selectCurrency.value == "libra") {
-        currencyName.innerHTML = "Libra Esterlina"
-        currencyImg.src = "./assets/libra.jpg"
-    }
-    if (selectCurrency.value == "peso-argentino") {
-        currencyName.innerHTML = "Peso Argentino"
-        currencyImg.src = "./assets/argentina.jpg"
     }
     if (selectCurrency.value == "real") {
         currencyName.innerHTML = "Real Brasileiro"
